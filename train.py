@@ -48,7 +48,11 @@ def train_model(n_estimators):
         # Guardar el modelo entrenado en un archivo .pkl
         joblib.dump(model, "model.pkl")
         # Registrar el modelo con MLflow
-        mlflow.sklearn.log_model(model, "random-forest-model")
+        mlflow.sklearn.log_model(
+            model,
+            name="random-forest-model",
+            skops_trusted_types=["sklearn.tree._tree.Tree"],
+        )
         # Registrar parámetros y métricas
         mlflow.log_param("n_estimators", n_estimators)
         mlflow.log_metric("accuracy", accuracy)
