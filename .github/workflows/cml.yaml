@@ -126,3 +126,5 @@ jobs:
           # Despliegue de la Web
           kubectl apply -f web-deployment.yaml
           kubectl apply -f web-service.yaml
+          # Monitorización de pods
+          kubectl apply -f pod-monitoring.yaml
