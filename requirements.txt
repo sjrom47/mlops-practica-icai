@@ -76,7 +76,7 @@ cachetools==7.1.8
     #   mlflow-tracing
 celery==5.6.3
     # via dvc-task
-certifi==2026.7.22
+certifi==2026.11.20
     # via
     #   httpcore
     #   httpx
@@ -249,8 +249,6 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httptools==0.8.0
-    # via streamlit
 httpx==0.28.1
     # via dagshub
 huey==3.4.0
@@ -314,11 +312,11 @@ matplotlib==3.11.1
     #   seaborn
 mdurl==0.1.2
     # via markdown-it-py
-mlflow==3.16.0
+mlflow==3.18.0
     # via mlops-practica-icai
-mlflow-skinny==3.16.0
+mlflow-skinny==3.18.0
     # via mlflow
-mlflow-tracing==3.16.0
+mlflow-tracing==3.18.0
     # via mlflow
 multidict==6.8.0
     # via
@@ -392,7 +390,7 @@ pathspec==0.12.1
     #   scmrepo
 pathvalidate==3.3.1
     # via dagshub
-pillow==12.3.0
+pillow==13.0.0
     # via
     #   dagshub-annotation-converter
     #   matplotlib
@@ -473,7 +471,9 @@ python-dotenv==1.2.3
     #   dotenv
     #   mlflow-skinny
 python-multipart==0.0.32
-    # via streamlit
+    # via
+    #   mlflow-skinny
+    #   streamlit
 pytz==2026.3.post1
     # via pandas
 pywin32==312 ; sys_platform == 'win32'
@@ -575,7 +575,7 @@ starlette==1.6.0
     #   fastapi
     #   mlflow-skinny
     #   streamlit
-streamlit==1.64.0
+streamlit==1.68.0
     # via mlops-practica-icai
 tabulate==0.10.0
     # via
@@ -585,8 +585,6 @@ tenacity==9.1.4
     # via dagshub
 threadpoolctl==3.6.0
     # via scikit-learn
-toml==0.10.2
-    # via streamlit
 tomlkit==0.15.1
     # via dvc
 tqdm==4.70.0
