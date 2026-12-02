@@ -19,4 +19,4 @@ spec:
           image: gcr.io/angular-rhythm-511106-k2/mlops-api:latest
           ports:
             - name: metrics
-            - containerPort: 5000
+              containerPort: 5000
